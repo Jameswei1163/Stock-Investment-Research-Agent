@@ -1,4 +1,4 @@
-# Stock Investment Research Agent
+# Stock Investment Research Agent · 股票投研助手
 
 面向 A 股的 AI 投研助手。输入一个研究问题，系统会收集财报、行情和公告，把结论与证据一起存入版本化档案。新财报发布后，可以回到同一份档案，逐条检查哪些判断需要更新。
 
